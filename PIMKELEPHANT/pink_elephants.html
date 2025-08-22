@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pink Elephants: Nature’s Rare Wonder</title>
+  <style>
+    /* Apple-style minimalism */
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background-color: #fefefe;
+      color: #1d1d1f;
+      line-height: 1.6;
+    }
+
+    header {
+      text-align: center;
+      padding: 4rem 2rem;
+      background: linear-gradient(to bottom, #ffd6e8, #fff);
+      animation: fadeIn 1.5s ease-in;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      color: #555;
+    }
+
+    section {
+      max-width: 960px;
+      margin: auto;
+      padding: 2rem;
+      animation: fadeInUp 1.2s ease-out;
+    }
+
+    h2 {
+      font-size: 2rem;
+      margin-top: 2rem;
+    }
+
+    ul {
+      padding-left: 1.5rem;
+    }
+
+    .gallery {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+      justify-content: center;
+      margin-top: 2rem;
+    }
+
+    .gallery img {
+      width: 280px;
+      border-radius: 12px;
+      opacity: 0;
+      transform: translateY(20px);
+      animation: fadeImage 1s ease forwards;
+    }
+
+    .gallery img:nth-child(1) { animation-delay: 0.3s; }
+    .gallery img:nth-child(2) { animation-delay: 0.6s; }
+    .gallery img:nth-child(3) { animation-delay: 0.9s; }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background-color: #f2f2f2;
+      font-size: 0.9rem;
+      color: #666;
+    }
+
+    a {
+      color: #0071e3;
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    a:hover {
+      color: #005bb5;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes fadeImage {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Pink Elephants</h1>
+    <p>Rare, beautiful, and misunderstood — discover the truth behind nature’s pastel giants</p>
+  </header>
+
+  <section>
+    <h2>🌸 Are Pink Elephants Real?</h2>
+    <p>Yes — though extremely rare. Pink elephants are typically albino African elephants whose pale skin appears pink due to a lack of pigmentation. These gentle giants have been spotted in regions like Botswana and South Africa, often becoming the subject of fascination and awe.</p>
+
+    <h2>🔍 Why Are They Pink?</h2>
+    <ul>
+      <li><strong>Albinism:</strong> A genetic condition resulting in reduced melanin, giving the skin a pale or pinkish hue.</li>
+      <li><strong>Light Reflection:</strong> Their skin may appear pink due to how sunlight reflects off their pale bodies, especially when wet or dusty.</li>
+      <li><strong>Myth vs. Reality:</strong> While “pink elephants” are often used metaphorically to describe hallucinations, real sightings have been documented.</li>
+    </ul>
+
+    <h2>📸 Gallery of Rare Sightings</h2>
+    <div class="gallery">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/37/African_Bush_Elephant.jpg" alt="Pink Elephant in the wild" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/32/African_Baby_Elephant.jpg" alt="Albino Elephant calf" />
+      <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/African_Elephant_Loxodonta.jpg" alt="Rare pink elephant sighting" />
+    </div>
+
+    <h2>🔗 Learn More</h2>
+    <p>Explore more about elephant conservation and rare wildlife:</p>
+    <ul>
+      <li><a href="https://www.worldwildlife.org/species/elephant" target="_blank">WWF: Elephant Conservation</a></li>
+      <li><a href="https://www.nationalgeographic.com/animals/mammals/facts/african-elephant" target="_blank">National Geographic: African Elephants</a></li>
+      <li><a href="https://www.savetheelephants.org/" target="_blank">Save the Elephants</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Pink Elephant Chronicles | Designed with love and curiosity</p>
+  </footer>
+</body>
+</html>
